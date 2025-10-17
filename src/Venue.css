@@ -1,0 +1,88 @@
+.venue-container {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    
+    background-image: linear-gradient(rgba(0, 13, 153, 0.7), rgba(255, 183, 0, 0.7)), url('/venues/concert.avif');
+   
+    
+  }
+
+  .venue-card {
+    display: flex;
+    text-align: justify;
+    align-items: center;
+    border: none; /* Remove border */
+    border-radius: 8px;
+    width: 90%; /* Set a wider width */
+    max-width: 1000px; /* Set maximum width to prevent overflowing */
+    height: 80%; /* Set a larger height */
+    max-height: 600px; /* Set maximum height to prevent overflowing */
+    padding: 30px; /* Add padding to create space between text and border */
+    background-color: rgba(255, 255, 255, 0.9); /* Set background color with opacity */
+  }
+  .venue-details {
+    flex: 1;
+    padding: 20px;
+  }
+  
+  .venue-image {
+    flex: 1;
+    position: relative;
+  }
+  
+  .venue-image img {
+    width: 100%;
+    height: 270px; /* Set a fixed height for the images */
+    object-fit: cover; /* Ensure the images fill the container while maintaining aspect ratio */
+    border-radius: 8px 8px 0 0; /* Apply border-radius only to top corners */
+  
+  }
+  
+  .carousel-btn.prev,
+  .carousel-btn.next {
+    cursor: pointer;
+    color: #ffffff;
+  }
+
+/* Media query for mobile devices */
+@media screen and (max-width: 768px) {
+  .venue-container {
+      height: auto; /* Set height to auto for smaller screens */
+      margin-right: 150px;
+  }
+
+  .venue-card {
+      flex-direction: column; /* Stack content vertically for smaller screens */
+      height: auto; /* Set height to auto for smaller screens */
+      max-height: none; /* Remove max-height for smaller screens */
+      padding: 20px; /* Adjust padding for smaller screens */
+      margin-top: 20px; /* Add margin to the top of the card */
+      margin-bottom: 20px; /* Add margin to create space between cards */
+  }
+
+  .venue-details,
+  .venue-image {
+      width: 100%; /* Set width to 100% for smaller screens */
+      max-width: none; /* Remove max-width for smaller screens */
+      padding: 0; /* Remove padding for smaller screens */
+  }
+
+  .venue-image {
+      height: 30%; /* Adjust the height of the image container */
+  }
+
+  .venue-image img {
+      width: 100%; /* Ensure the image fills its container */
+      height: 100%; /* Ensure the image fills its container */
+      object-fit: cover; /* Maintain aspect ratio and fill container */
+  }
+}
